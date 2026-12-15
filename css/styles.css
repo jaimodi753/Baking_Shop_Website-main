@@ -1,0 +1,817 @@
+
+:root {
+    --red: #a51f30;
+    --ink: #302326;
+    --cream: #ffffff;
+    --line: #e5d9da;
+    --muted: #6b5a5d;
+    --green: #365a43;
+    --gold: #a51f30;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    background: white;
+    color: var(--ink);
+    font: 16px/1.6 Arial, Helvetica, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+    border: 1px solid var(--line);
+    background: white;
+    color: var(--ink);
+    border-radius: 3px;
+    padding: 12px 20px;
+    min-height: 45px;
+}
+
+button:hover {
+    border-color: var(--red);
+    background: #fff3f4;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.55;
+}
+
+button.primary {
+    background: var(--red);
+    border-color: var(--red);
+    color: white;
+}
+
+button.primary:hover {
+    background: #821724;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--red);
+    outline-offset: 4px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 12px 6%;
+    background: white;
+    border-bottom: 2px solid var(--red);
+}
+
+.brand {
+    display: block;
+    flex-shrink: 0;
+    text-decoration: none;
+}
+
+.brand-logo {
+    display: block;
+    width: 110px;
+    height: auto;
+}
+
+.header-title {
+    color: var(--red);
+    font: 28px Georgia, serif;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-left: auto;
+}
+
+nav button {
+    background: transparent;
+    border: none;
+    font-size: 15px;
+    padding: 10px;
+}
+
+nav button:hover {
+    background: transparent;
+    color: var(--red);
+    text-decoration: underline;
+}
+
+.textsize {
+    padding: 6px 14px;
+    font-size: 20px;
+}
+
+.owner-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 12px 6%;
+    background: #fff4f4;
+    border-bottom: 1px solid var(--line);
+}
+
+/* Main content */
+
+main {
+    max-width: 1250px;
+    min-height: 75vh;
+    margin: auto;
+    padding: 35px 30px 60px;
+}
+
+h1,
+h2,
+h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    line-height: 1.2;
+}
+
+h1 {
+    margin: 15px 0 24px;
+    font-size: 48px;
+}
+
+h2 {
+    margin: 15px 0;
+    font-size: 30px;
+}
+
+h3 {
+    margin: 12px 0;
+    font-size: 23px;
+}
+
+p {
+    margin: 12px 0 24px;
+}
+
+/* Homepage */
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 500px;
+    padding: 60px 45px;
+    margin-bottom: 15px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #ffffff 0%,
+            rgba(255, 255, 255, 0.96) 25%,
+            rgba(255, 255, 255, 0.75) 42%,
+            rgba(255, 255, 255, 0.15) 70%,
+            rgba(255, 255, 255, 0) 90%
+        ),
+        url("../cupcake.png");
+
+    background-size: cover;
+    background-position: center right;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    max-width: 400px;
+}
+
+.hero h1 {
+    color: var(--red);
+    font-size: 54px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    color: #51484a;
+    max-width: 390px;
+}
+
+.prototype-note {
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 20px;
+}
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 24px 0;
+}
+
+/* Shared layouts */
+
+.grid3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 25px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: white;
+}
+
+.card p {
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.section-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 12px;
+}
+
+.eyebrow {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.muted {
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.small {
+    font-size: 14px;
+}
+
+/* Order steps */
+
+.steps {
+    display: flex;
+    gap: 12px;
+    margin: 8px 0 30px;
+}
+
+.step {
+    flex: 1;
+    min-height: 58px;
+    padding: 8px 14px;
+    border-width: 0 0 3px;
+    border-radius: 0;
+    background: transparent;
+    text-align: left;
+    font-size: 16px;
+}
+
+.step.active {
+    border-color: var(--red);
+    background: #fff4f4;
+    color: var(--red);
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 315px;
+    align-items: start;
+    gap: 28px;
+}
+
+.summary {
+    position: sticky;
+    top: 20px;
+    background: #fff4f4;
+}
+
+.summary hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid var(--line);
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.full {
+    grid-column: 1 / -1;
+}
+
+/* Form fields */
+
+label {
+    display: block;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+input,
+select,
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 48px;
+    margin-top: 7px;
+    padding: 12px;
+    border: 1px solid #c9bfc0;
+    border-radius: 3px;
+    background: white;
+    color: var(--ink);
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.check-label {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.check-label input {
+    width: 24px;
+    min-height: 24px;
+    margin: 3px 0;
+}
+
+.required-mark {
+    color: var(--red);
+    font-weight: bold;
+    margin-left: 3px;
+}
+
+/* Decorations */
+
+.decoration {
+    margin: 12px 0;
+    padding: 16px 18px;
+    border-left: 3px solid var(--red);
+    background: #fff4f4;
+}
+
+.decoration .actions {
+    margin: 10px 0 0;
+}
+
+.decoration button {
+    min-height: 36px;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 3px;
+    background: #f1e9e9;
+    color: #655153;
+    font-size: 13px;
+}
+
+.badge.green {
+    background: #e3eee4;
+    color: var(--green);
+}
+
+.notice {
+    margin: 16px 0;
+    padding: 14px 18px;
+    background: #fff4f4;
+    font-size: 15px;
+}
+
+.empty {
+    padding: 40px;
+    text-align: center;
+}
+
+/* Staff dashboard */
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.metrics strong {
+    display: block;
+    font: 34px Georgia, serif;
+}
+
+.metrics span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th,
+td {
+    padding: 15px 10px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    color: var(--muted);
+    font-size: 12px;
+    background: #fff4f4;
+}
+
+td button {
+    min-height: 38px;
+    padding: 6px 12px;
+    font-size: 13px;
+}
+
+.split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.message {
+    margin: 12px 0;
+    padding: 14px 18px;
+    background: #fff4f4;
+    white-space: pre-wrap;
+}
+
+.message small {
+    display: block;
+    color: var(--muted);
+}
+
+.order-id {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.preview-images {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.preview-images img {
+    width: 100px;
+    height: 100px;
+    border-radius: 3px;
+    object-fit: cover;
+}
+
+.error {
+    color: #9d142c;
+    font-weight: bold;
+}
+
+/* Live cake preview */
+
+.cake-preview {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--line);
+}
+
+.cake-preview-heading {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.cake-preview-badge {
+    font-size: 11px;
+    background: #f1e9e9;
+    color: var(--ink);
+    border-radius: 3px;
+    padding: 4px 8px;
+}
+
+.cake-preview svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 340px;
+    margin: 12px auto;
+    background: #fff;
+    border: 1px solid var(--line);
+}
+
+.cake-layer-key {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.cake-layer-key li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+}
+
+.cake-layer-key li > span {
+    width: 24px;
+    height: 15px;
+    border: 1px solid #b9a88f;
+    border-radius: 3px;
+    flex-shrink: 0;
+}
+
+.cake-layer-key strong {
+    display: inline-block;
+    min-width: 52px;
+}
+
+.cake-preview p {
+    line-height: 1.5;
+    margin-bottom: 0;
+}
+
+/* Dialogs */
+
+dialog {
+    width: min(560px, 94vw);
+    max-height: 90vh;
+    overflow: auto;
+    padding: 30px;
+    border: 1px solid var(--line);
+    border-radius: 3px;
+    background: white;
+}
+
+dialog::backdrop {
+    background: #30232988;
+}
+
+dialog label {
+    margin: 15px 0;
+}
+
+.close {
+    float: right;
+}
+
+#toast {
+    position: fixed;
+    bottom: 25px;
+    left: 50%;
+    z-index: 10;
+    display: none;
+    max-width: 90vw;
+    padding: 14px 24px;
+    border-radius: 3px;
+    background: var(--ink);
+    color: white;
+    transform: translateX(-50%);
+}
+
+/* Voice input */
+
+.voice-controls {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 12px 0 22px;
+}
+
+.voice-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    border-color: var(--line);
+    background: #fff4f4;
+}
+
+.voice-button svg {
+    width: 23px;
+    height: 26px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+}
+
+.voice-undo {
+    border: none;
+    background: transparent;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+#voiceStatus {
+    padding: 16px;
+    background: #fff4f4;
+}
+
+/* Accessibility */
+
+body.large {
+    font-size: 21px;
+}
+
+body.large label,
+body.large input,
+body.large select,
+body.large textarea,
+body.large button {
+    font-size: 20px;
+}
+
+body.large .muted,
+body.large .small,
+body.large .card p,
+body.large td {
+    font-size: 18px;
+}
+
+/* Footer */
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 25px 6%;
+    border-top: 1px solid var(--line);
+    background: white;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* Desktop */
+
+@media (min-width: 851px) {
+    .summary {
+        max-height: calc(100vh - 40px);
+        overflow-y: auto;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 850px) {
+
+    header {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 12px 20px;
+    }
+
+    .brand-logo {
+        width: 80px;
+    }
+
+    .header-title {
+        font-size: 21px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        margin-left: 0;
+        gap: 10px;
+    }
+
+    .textsize {
+        margin-left: auto;
+    }
+
+    main {
+        padding: 20px 15px 45px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 35px 25px;
+
+        background:
+            linear-gradient(
+                90deg,
+                rgba(255, 255, 255, 0.96),
+                rgba(255, 255, 255, 0.72)
+            ),
+            url("../cupcake.jpg");
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .grid3,
+    .layout,
+    .fields {
+        grid-template-columns: 1fr;
+    }
+
+    .summary {
+        position: static;
+    }
+
+    .metrics {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .steps {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    footer {
+        display: block;
+    }
+
+    footer span {
+        display: block;
+        margin: 5px 0;
+    }
+}
+
+/* Printing */
+
+@media print {
+
+    header,
+    footer,
+    button,
+    .steps,
+    .owner-nav,
+    #toast {
+        display: none !important;
+    }
+
+    main {
+        max-width: none;
+        padding: 0;
+    }
+
+    body {
+        background: white;
+    }
+
+    .hero {
+        background: none;
+    }
+
+    .layout {
+        display: block;
+    }
+
+    .summary,
+    .metrics {
+        display: none;
+    }
+
+    .card {
+        break-inside: avoid;
+    }
+}

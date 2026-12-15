@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Bing's Bakery | Custom Cakes</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header>
+
+        <a class="brand" href="#customer" id="brandLink">
+            <img
+                class="brand-logo"
+                src="Bings Bakery Logo-transparent.png"
+                alt="Bing's Bakery"
+            >
+        </a>
+
+        <div class="header-title">
+            Bing's Bakery
+        </div>
+
+        <nav aria-label="Main navigation">
+
+            <button id="requestsButton">
+                My Requests
+            </button>
+
+            <button id="staffButton">
+                Staff Portal
+            </button>
+
+        </nav>
+
+        <button
+            class="textsize"
+            id="textSizeButton"
+            aria-label="Change text size"
+        >
+            Aa
+        </button>
+
+    </header>
+
+    <div class="owner-nav" id="ownerNav" hidden>
+
+        <button id="staffOrdersButton">
+            Orders
+        </button>
+
+        <button id="productionButton">
+            Production
+        </button>
+
+
+    </div>
+
+    <main id="app"></main>
+
+    <footer>
+
+        <span>
+            Bing's Bakery
+        </span>
+
+        <span>
+            Custom Cake Ordering
+        </span>
+
+    </footer>
+
+    <div id="toast" role="status" aria-live="polite"></div>
+
+    <dialog id="help">
+
+        <form method="dialog">
+
+            <button class="close" aria-label="Close">
+                &times;
+            </button>
+
+        </form>
+
+        <h2>Order Assistance</h2>
+
+        <label>
+            Your name
+            <span class="required-mark">*</span>
+            <input id="helpname" placeholder="Name">
+        </label>
+
+        <label>
+            Phone number
+            <span class="required-mark">*</span>
+            <input
+                id="helpnumber"
+                type="tel"
+                placeholder="Phone number"
+            >
+        </label>
+
+        <button class="primary" id="callbackButton">
+            Save Callback Request
+        </button>
+
+        <p class="muted">
+            Requests are stored locally.
+            No phone call will be placed.
+        </p>
+
+    </dialog>
+
+    <dialog id="voiceDialog">
+
+        <form method="dialog">
+
+            <button class="close" aria-label="Close voice input">
+                &times;
+            </button>
+
+        </form>
+
+        <h2>Voice Input</h2>
+
+        <p>
+            Describe your cake decorations, colors,
+            or other instructions.
+        </p>
+
+        <p class="muted">
+            Your browser may use an online speech recognition
+            service. Review your text before submitting.
+        </p>
+
+        <!-- <p id="voiceStatus" role="status" aria-live="polite">
+            Select Start Speaking to begin.
+        </p> -->
+
+        <div class="actions">
+
+            <button id="voiceStart" class="primary">
+                Start Speaking
+            </button>
+
+            <button id="voiceStop" disabled>
+                Stop Listening
+            </button>
+
+            <button id="voiceDone">
+                Done
+            </button>
+
+        </div>
+
+    </dialog>
+
+    <script defer src="js/utils.js"></script>
+    <script defer src="js/models/CakeDraft.js"></script>
+    <script defer src="js/services/OrderRepository.js"></script>
+    <script defer src="js/services/VoiceInput.js"></script>
+    <script defer src="js/views/BakeryViews.js"></script>
+    <script defer src="js/BakeryApp.js"></script>
+    <script defer src="js/main.js"></script>
+
+</body>
+</html>
